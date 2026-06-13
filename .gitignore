@@ -1,0 +1,31 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.pio/build/
+.pio/libdeps/
+
+# VS Code
+.vscode/
+*.code-workspace
+.claude/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Credentials — never commit
+src/config.h
+
+# Build artifacts
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# Logs
+*.log
+
+**/CLAUDE.md

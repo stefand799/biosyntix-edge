@@ -1,0 +1,39 @@
+#pragma once
+
+// WiFi
+#define WIFI_SSID       "your_wifi_ssid"
+#define WIFI_PASSWORD   "your_wifi_password"
+
+// MQTT
+#define MQTT_BROKER     "your_server_ip"
+#define MQTT_PORT       1883
+#define MQTT_CLIENT_ID  "biosyntix-edge-01"
+#define REACTOR_ID      "your-reactor-uuid-here"
+
+// Topics
+#define TOPIC_SENSORS   "biosyntix/reactor/" REACTOR_ID "/sensors"
+#define TOPIC_CMD       "biosyntix/reactor/" REACTOR_ID "/cmd"
+
+// Pins
+#define PIN_ONEWIRE     4
+#define PIN_MOISTURE_1  34
+#define PIN_MOISTURE_2  35
+#define PIN_MQ4         32
+#define PIN_MQ135       33
+#define PIN_PH          36
+#define PIN_RELAY_PUMP  26
+#define PIN_LED         2
+
+// Sensor config
+#define PH_SENSOR_ENABLED     false
+#define PUBLISH_INTERVAL_MS   30000
+#define MQ_WARMUP_MS          120000
+
+// Moisture thresholds (0-100%)
+#define MOISTURE_AUTO_PUMP_THRESHOLD  40.0
+#define MOISTURE_PUMP_DURATION_MS     5000
+#define MOISTURE_PUMP_COOLDOWN_MS     600000
+
+// ADC calibration — moisture sensors
+#define MOISTURE_ADC_DRY    3200
+#define MOISTURE_ADC_WET    1200
